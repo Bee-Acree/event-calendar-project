@@ -46,6 +46,31 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BandMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BandMenu.Designer.cs">
+      <DependentUpon>BandMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Calendar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Calendar.Designer.cs">
+      <DependentUpon>Calendar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EventMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EventMenu.Designer.cs">
+      <DependentUpon>EventMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MemberMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MemberMenu.Designer.cs">
+      <DependentUpon>MemberMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MenuManager.cs" />
     <Compile Include="MainMenu.cs">
       <SubType>Form</SubType>
     </Compile>
