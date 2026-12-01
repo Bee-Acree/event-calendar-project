@@ -46,6 +46,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Artist.cs" />
+    <Compile Include="Band.cs" />
     <Compile Include="BandMenu.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -58,12 +60,14 @@
     <Compile Include="Calendar.Designer.cs">
       <DependentUpon>Calendar.cs</DependentUpon>
     </Compile>
+    <Compile Include="Event.cs" />
     <Compile Include="EventMenu.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="EventMenu.Designer.cs">
       <DependentUpon>EventMenu.cs</DependentUpon>
     </Compile>
+    <Compile Include="Member.cs" />
     <Compile Include="MemberMenu.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -79,6 +83,7 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Venue.cs" />
     <EmbeddedResource Include="MainMenu.resx">
       <DependentUpon>MainMenu.cs</DependentUpon>
     </EmbeddedResource>

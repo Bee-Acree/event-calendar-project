@@ -17,9 +17,32 @@ namespace event_calendar
             InitializeComponent();
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void MainMenu_Load(object sender, EventArgs e)
         {
-            return;
+
         }
+
+
+        #region Button Click Events
+        private void CreateBandButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void CreateVenueButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void CreateEventButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ViewCalendarButton_Click(object sender, EventArgs e)
+        {
+
+        }
+        #endregion
     }
 }

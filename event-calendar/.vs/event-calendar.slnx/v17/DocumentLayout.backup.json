@@ -3,44 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\calendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\calendar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\eventmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\eventmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\membermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\membermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\bandmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\bandmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\mainmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|c:\\users\\beeac\\documents\\classes\\fall 26\\itcs_3112\\event-calendar-project\\event-calendar\\event-calendar\\mainmenu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
-      "RelativeMoniker": "D:0:0:{BAB7F5F0-C9E3-4088-BB31-3750A1414BF1}|event-calendar\\event-calendar.csproj|solutionrelative:event-calendar\\mainmenu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,11 +18,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 226,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "MainMenu.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MainMenu.cs",
               "RelativeDocumentMoniker": "event-calendar\\MainMenu.cs",
@@ -67,114 +35,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Calendar.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\Calendar.cs",
-              "RelativeDocumentMoniker": "event-calendar\\Calendar.cs",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\Calendar.cs [Design]",
-              "RelativeToolTip": "event-calendar\\Calendar.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:58:41.507Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "EventMenu.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\EventMenu.cs",
-              "RelativeDocumentMoniker": "event-calendar\\EventMenu.cs",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\EventMenu.cs [Design]",
-              "RelativeToolTip": "event-calendar\\EventMenu.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:58:31.38Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MemberMenu.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MemberMenu.cs",
-              "RelativeDocumentMoniker": "event-calendar\\MemberMenu.cs",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MemberMenu.cs [Design]",
-              "RelativeToolTip": "event-calendar\\MemberMenu.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:58:23.353Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BandMenu.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\BandMenu.cs",
-              "RelativeDocumentMoniker": "event-calendar\\BandMenu.cs",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\BandMenu.cs [Design]",
-              "RelativeToolTip": "event-calendar\\BandMenu.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T16:58:09.894Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "MenuManager.cs",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MenuManager.cs",
-              "RelativeDocumentMoniker": "event-calendar\\MenuManager.cs",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MenuManager.cs",
-              "RelativeToolTip": "event-calendar\\MenuManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T15:33:29.342Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\Program.cs",
-              "RelativeDocumentMoniker": "event-calendar\\Program.cs",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\Program.cs",
-              "RelativeToolTip": "event-calendar\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T15:09:41.921Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "MainMenu.cs",
               "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MainMenu.cs",
               "RelativeDocumentMoniker": "event-calendar\\MainMenu.cs",
               "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MainMenu.cs",
               "RelativeToolTip": "event-calendar\\MainMenu.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAhwBoAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-18T15:11:29.987Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainMenu.resx",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MainMenu.resx",
-              "RelativeDocumentMoniker": "event-calendar\\MainMenu.resx",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MainMenu.resx",
-              "RelativeToolTip": "event-calendar\\MainMenu.resx",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2026-11-18T15:09:39.051Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainMenu.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MainMenu.Designer.cs",
-              "RelativeDocumentMoniker": "event-calendar\\MainMenu.Designer.cs",
-              "ToolTip": "C:\\Users\\Beeac\\Documents\\Classes\\Fall 26\\ITCS_3112\\event-calendar-project\\event-calendar\\event-calendar\\MainMenu.Designer.cs",
-              "RelativeToolTip": "event-calendar\\MainMenu.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T15:09:31.254Z",
               "EditorCaption": ""
             }
           ]
