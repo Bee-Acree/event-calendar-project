@@ -68,12 +68,6 @@
       <DependentUpon>EventMenu.cs</DependentUpon>
     </Compile>
     <Compile Include="Member.cs" />
-    <Compile Include="MemberMenu.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="MemberMenu.Designer.cs">
-      <DependentUpon>MemberMenu.cs</DependentUpon>
-    </Compile>
     <Compile Include="MenuManager.cs" />
     <Compile Include="MainMenu.cs">
       <SubType>Form</SubType>
@@ -84,6 +78,21 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Venue.cs" />
+    <Compile Include="VenueMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VenueMenu.Designer.cs">
+      <DependentUpon>VenueMenu.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BandMenu.resx">
+      <DependentUpon>BandMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Calendar.resx">
+      <DependentUpon>Calendar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EventMenu.resx">
+      <DependentUpon>EventMenu.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MainMenu.resx">
       <DependentUpon>MainMenu.cs</DependentUpon>
     </EmbeddedResource>
@@ -96,6 +105,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="VenueMenu.resx">
+      <DependentUpon>VenueMenu.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
